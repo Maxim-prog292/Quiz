@@ -1,0 +1,19 @@
+{
+  "source_collection": "RMI_Velvet_Interactive_Complete v02",
+  "app": "Quiz-main",
+  "assets": [
+    {
+      "id": "N04",
+      "state": "open",
+      "file": "assets/velvet/models/common/N04_open.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N04/PNG/N04_open.png",
+      "source_sha256": "08e0a890e90c3178ae0ab64977782681134a52f54783c4926fb7c3c8c1b44096",
+      "dimensions": [
+        768,
+        696
+      ],
+      "bytes": 77356,
+      "crop": "none; full common canvas retained"
+    }
+  ]
+}

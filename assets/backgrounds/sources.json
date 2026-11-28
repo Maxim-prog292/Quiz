@@ -1,0 +1,25 @@
+{
+  "generator": "built-in image_gen",
+  "background_id": "quiz",
+  "name": "Викторина · Зимняя библиотека",
+  "master": "Фоны_исходники/quiz.png",
+  "source_size": [
+    1672,
+    941
+  ],
+  "source_sha256": "5022a1a9c0fe76a0544397138f822beda888b0a7f305085ea41964dab042df35",
+  "files": [
+    {
+      "file": "theme.webp",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 117326,
+      "sha256": "5cdfc6f123402d734242ae0288e05a7a059a527aa08ec4b1bdf84e943a3ed719",
+      "source_sha256": "5022a1a9c0fe76a0544397138f822beda888b0a7f305085ea41964dab042df35",
+      "source_master": "Фоны_исходники/quiz.png",
+      "prompt_ref": "Background_генерация.json#quiz"
+    }
+  ]
+}
